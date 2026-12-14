@@ -1,0 +1,19 @@
+# rust-rate-limited-order-worker
+
+> Async Rust worker that rate-limits e-commerce order jobs and acknowledges them through Infrai queues.
+
+## What this repository proves
+
+User outcome: A focused async worker showing bounded consumption, typed errors, and a reversible queue cutover.
+Use case: ecommerce-queue-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `queue.publish`
+
+Infrai capabilities used: queue.publish, queue.consume, queue.ack
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
